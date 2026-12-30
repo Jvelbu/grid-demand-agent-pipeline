@@ -38,5 +38,6 @@ still valid), and 2 means the input could not be used.
 2. List each issue with its day or hour.
 3. Give daily totals and the highest peak, with units (MWh) and Eastern time.
 
-Take every number from the report. Never estimate or fill in missing hours, and
+Say which numbers are EIA's and which we calculated, using `sources` in the
+report. Take every number from the report. Never estimate or fill in missing hours, and
 do not state a cause for a mismatch unless you have checked it.

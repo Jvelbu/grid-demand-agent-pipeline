@@ -11,6 +11,10 @@ import sys
 import pandas as pd
 
 TIMEZONE = "America/New_York"
+UNITS = "megawatthours"
+# Codes checked against EIA's metadata: see docs/eia-metadata.md
+HOURLY_ROUTE = "electricity/rto/region-data"
+DAILY_ROUTE = "electricity/rto/daily-region-data"
 TOLERANCE_MWH = 1.0  # allowed gap between the hourly sum and the daily total
 # Hours outside this multiple of the median are flagged. A rough sanity check,
 # not a statistical test: it is meant to catch unit errors and dropped digits.
@@ -30,11 +34,13 @@ def load_rows(path):
     if not isinstance(rows, list) or not rows:
         raise InputError(f"{path}: expected a non-empty list of rows")
     df = pd.DataFrame(rows)
-    missing = {"period", "respondent", "type", "value"} - set(df.columns)
+    missing = {"period", "respondent", "type", "value", "value-units"} - set(df.columns)
     if missing:
         raise InputError(f"{path}: missing columns {sorted(missing)}")
     if df["respondent"].nunique() != 1 or set(df["type"]) != {"D"}:
         raise InputError(f"{path}: expected demand (type D) for one respondent")
+    if set(df["value-units"]) != {UNITS}:
+        raise InputError(f"{path}: expected values in {UNITS}")
     df["value"] = pd.to_numeric(df["value"], errors="coerce")
     return df
 
@@ -117,6 +123,8 @@ def reconcile(hourly, daily):
         result = {"day": day, "status": status, "hours": count, "expected_hours": expected,
                   "hourly_sum_mwh": total, "eia_daily_mwh": eia}
         if rows is not None:
+            result["hours_ending_utc"] = [t.strftime("%Y-%m-%dT%H") for t in
+                                          (rows["hour_end"].min(), rows["hour_end"].max())]
             peak = rows.loc[rows["value"].idxmax()]
             result["peak_mwh"] = float(peak["value"])
             result["peak_hour_ending"] = peak["hour_end"].tz_convert(TIMEZONE).isoformat()
@@ -124,6 +132,28 @@ def reconcile(hourly, daily):
         if status != "ok":
             issues.append({"check": status, "day": day})
     return results, issues
+
+
+def describe_sources(respondent):
+    """Say where each number in the daily results comes from.
+
+    The period is in each daily result: `day`, `hours_ending_utc` and
+    `peak_hour_ending`. The input files hold rows only, so the routes are the
+    ones scripts/fetch_fixtures.py uses, not something read from the files.
+    """
+    hourly = {"route": HOURLY_ROUTE, "respondent": respondent, "type": "D"}
+    daily = {"route": DAILY_ROUTE, "respondent": respondent, "type": "D",
+             "timezone": "Eastern"}
+    return {
+        "hours": {"origin": "calculated", "how": "count of usable hourly values", **hourly},
+        "expected_hours": {"origin": "calculated", "how": f"length of the day in {TIMEZONE}"},
+        "hourly_sum_mwh": {"origin": "calculated", "how": "sum of usable hourly values",
+                           "units": UNITS, **hourly},
+        "eia_daily_mwh": {"origin": "eia", "how": "published daily total",
+                          "units": UNITS, **daily},
+        "peak_mwh": {"origin": "eia", "how": "highest usable hourly value",
+                     "units": UNITS, **hourly},
+    }
 
 
 def run(hourly_path, daily_path):
@@ -139,7 +169,7 @@ def run(hourly_path, daily_path):
     issues = hour_issues + day_issues
     return {"respondent": respondent, "timezone": TIMEZONE,
             "status": "issues_found" if issues else "ok",
-            "issues": issues, "days": days}
+            "issues": issues, "sources": describe_sources(respondent), "days": days}
 
 
 def main(argv=None):

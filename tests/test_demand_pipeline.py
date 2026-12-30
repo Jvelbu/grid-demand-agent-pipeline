@@ -46,6 +46,36 @@ def test_hour_ending_at_midnight_belongs_to_previous_day(data):
     assert days["2026-12-02T06"] == "2026-12-02"
 
 
+def test_stamps_are_hour_ending(data):
+    hourly, daily = (dp.pd.DataFrame(rows) for rows in data)
+    official = daily.set_index("period")["value"].astype(int).sort_index()
+    hourly["value"] = hourly["value"].astype(int)
+
+    ending = dp.prepare_hourly(hourly).groupby("day")["value"].sum()
+    assert (ending == official).all()
+
+    # Reading the same stamps as hour-starting must not reconcile.
+    stamps = dp.pd.to_datetime(hourly["period"], utc=True).dt.tz_convert(dp.TIMEZONE)
+    starting = hourly.groupby(stamps.dt.strftime("%Y-%m-%d"))["value"].sum()
+    assert not (starting[official.index] == official).any()
+
+
+def test_every_number_names_its_source(data, run):
+    report = run(*data)
+    for day in report["days"]:
+        numbers = {k for k, v in day.items() if isinstance(v, (int, float))}
+        assert numbers == set(report["sources"])
+    assert report["sources"]["eia_daily_mwh"]["origin"] == "eia"
+    assert report["sources"]["hourly_sum_mwh"]["origin"] == "calculated"
+    assert report["days"][0]["hours_ending_utc"] == ["2026-12-01T06", "2026-12-02T05"]
+
+
+def test_wrong_units_are_rejected(data, run):
+    data[0][0]["value-units"] = "megawatts"
+    with pytest.raises(dp.InputError, match="megawatthours"):
+        run(*data)
+
+
 @pytest.mark.parametrize("day,hours", [
     ("2026-12-01", 24), ("2026-03-08", 23), ("2026-11-01", 25)])
 def test_clock_changes(day, hours):
