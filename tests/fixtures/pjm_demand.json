@@ -1,0 +1,1550 @@
+{
+  "response": {
+    "total": "168",
+    "dateFormat": "YYYY-MM-DD\"T\"HH24",
+    "frequency": "hourly",
+    "data": [
+      {
+        "period": "2026-12-23T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "104270",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "103982",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "102992",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100912",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97699",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95019",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "92879",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "90927",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "89674",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "89169",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "89627",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "91548",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94672",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "98085",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "99346",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "99002",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "98842",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "98352",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97648",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97626",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96896",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96513",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97807",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100116",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "99109",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97523",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95735",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93233",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "90249",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "87915",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "85002",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "82888",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "81207",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "80537",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "80694",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "82125",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "84978",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "87359",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "89910",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93435",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96401",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97155",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97261",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97259",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96339",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95746",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96323",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97739",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96366",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94760",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93717",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "92539",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "90893",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "89664",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "88568",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "87870",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "87133",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "87301",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "88157",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "89182",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "91301",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94777",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96877",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96662",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96914",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96597",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95850",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94490",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "92724",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "92608",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95943",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100145",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "101030",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "101027",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "101142",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100497",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "99298",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97477",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95678",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94742",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94003",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93581",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93327",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94957",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97807",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100171",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100571",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "99524",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "98341",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95952",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93855",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "92578",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "91844",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "91343",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94329",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "99321",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100801",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100935",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100471",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "99172",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97452",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95982",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94370",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93203",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "92764",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "92805",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93447",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93426",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95468",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97076",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97727",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97966",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "98074",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "98025",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97796",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96858",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95503",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95683",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "98298",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "102382",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "102918",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "102325",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "101312",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "99215",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96810",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94797",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "92795",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "91341",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "90474",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "90089",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "90670",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93005",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "97358",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "101060",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "103331",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "104520",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "105570",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "106304",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "106725",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "106573",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "105974",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "105379",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "106165",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "109050",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "109047",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "107553",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "105952",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "103245",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100020",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "98012",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "96049",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "94303",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93184",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "92650",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "93081",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "95307",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100052",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "103887",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "104517",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "102769",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "103047",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "102639",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "102069",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "101803",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100828",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "100907",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "103266",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "D",
+        "type-name": "Demand",
+        "value": "107560",
+        "value-units": "megawatthours"
+      }
+    ],
+    "description": "Hourly demand, day-ahead demand forecast, net generation, and interchange by balancing authority.  \n    Source: Form EIA-930\n    Product: Hourly Electric Grid Monitor"
+  },
+  "request": {
+    "command": "/v2/electricity/rto/region-data/data/",
+    "params": {
+      "frequency": "hourly",
+      "data": [
+        "value"
+      ],
+      "facets": {
+        "respondent": [
+          "PJM"
+        ],
+        "type": [
+          "D"
+        ]
+      },
+      "start": "2026-12-23T00",
+      "end": "2026-12-29T23",
+      "sort": [
+        {
+          "column": "period",
+          "direction": "asc"
+        }
+      ],
+      "length": "5000"
+    }
+  },
+  "apiVersion": "2.1.14",
+  "ExcelAddInVersion": "2.1.0"
+}

@@ -1,0 +1,1550 @@
+{
+  "response": {
+    "total": "168",
+    "dateFormat": "YYYY-MM-DD\"T\"HH24",
+    "frequency": "hourly",
+    "data": [
+      {
+        "period": "2026-12-23T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "104414",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "103248",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "100945",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97071",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92964",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "88396",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "85574",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "84221",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "83857",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "84942",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "88533",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94193",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98189",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98446",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97060",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95557",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94332",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93842",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93873",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94387",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95681",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98377",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101724",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-23T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101378",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "99778",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97528",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94513",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "89941",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "85294",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "87549",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "84940",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "83679",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "83274",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "84012",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "86290",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90113",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93334",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95124",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95229",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94371",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93017",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "91298",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "89863",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "89235",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "89509",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "91604",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95237",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-24T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94698",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93224",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "91794",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90162",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "87976",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "85012",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93605",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "91386",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90342",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90047",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90654",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92322",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94887",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97711",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "99376",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "99317",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98191",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97028",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95506",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93895",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92976",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93451",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95698",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "99817",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-25T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "100753",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "100797",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "100812",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "100091",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98094",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95400",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94011",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92376",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92071",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92085",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93151",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95288",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98373",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101026",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101032",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98415",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95656",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93305",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "91420",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90082",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "89890",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "91203",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94806",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "99990",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-26T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101070",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101168",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101000",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "99934",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97652",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94824",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92708",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90432",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "89893",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "89839",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90728",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92559",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95572",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98255",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98806",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97425",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95663",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94169",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93441",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93129",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93369",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95022",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "98697",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "103813",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-27T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "104664",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "104394",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "103180",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "100829",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97521",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94089",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90795",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "89503",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "88621",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "88835",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "90721",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "95083",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101559",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "106199",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "106958",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "105740",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "104318",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "103174",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "102361",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "102052",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101971",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "102903",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "105564",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "109458",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-28T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "110020",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T00",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "109335",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T01",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "108286",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T02",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "105753",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T03",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "101654",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T04",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97618",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T05",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "94600",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T06",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92864",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T07",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "91949",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T08",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "92117",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T09",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "93571",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T10",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "97855",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T11",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "104215",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T12",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "108647",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T13",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "108709",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T14",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "106394",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T15",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "104089",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T16",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "102083",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T17",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "100725",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T18",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "100099",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T19",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "99900",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T20",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "100660",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T21",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "103827",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T22",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "108222",
+        "value-units": "megawatthours"
+      },
+      {
+        "period": "2026-12-29T23",
+        "respondent": "PJM",
+        "respondent-name": "PJM Interconnection, LLC",
+        "type": "DF",
+        "type-name": "Day-ahead demand forecast",
+        "value": "109306",
+        "value-units": "megawatthours"
+      }
+    ],
+    "description": "Hourly demand, day-ahead demand forecast, net generation, and interchange by balancing authority.  \n    Source: Form EIA-930\n    Product: Hourly Electric Grid Monitor"
+  },
+  "request": {
+    "command": "/v2/electricity/rto/region-data/data/",
+    "params": {
+      "frequency": "hourly",
+      "data": [
+        "value"
+      ],
+      "facets": {
+        "respondent": [
+          "PJM"
+        ],
+        "type": [
+          "DF"
+        ]
+      },
+      "start": "2026-12-23T00",
+      "end": "2026-12-29T23",
+      "sort": [
+        {
+          "column": "period",
+          "direction": "asc"
+        }
+      ],
+      "length": "5000"
+    }
+  },
+  "apiVersion": "2.1.14",
+  "ExcelAddInVersion": "2.1.0"
+}
