@@ -1,0 +1,79 @@
+[
+ {
+  "period": "2026-12-07",
+  "respondent": "ISNE",
+  "respondent-name": "ISO New England",
+  "type": "D",
+  "type-name": "Demand",
+  "timezone": "Eastern",
+  "timezone-description": "Eastern",
+  "value": "318142",
+  "value-units": "megawatthours"
+ },
+ {
+  "period": "2026-12-06",
+  "respondent": "ISNE",
+  "respondent-name": "ISO New England",
+  "type": "D",
+  "type-name": "Demand",
+  "timezone": "Eastern",
+  "timezone-description": "Eastern",
+  "value": "307542",
+  "value-units": "megawatthours"
+ },
+ {
+  "period": "2026-12-05",
+  "respondent": "ISNE",
+  "respondent-name": "ISO New England",
+  "type": "D",
+  "type-name": "Demand",
+  "timezone": "Eastern",
+  "timezone-description": "Eastern",
+  "value": "287117",
+  "value-units": "megawatthours"
+ },
+ {
+  "period": "2026-12-04",
+  "respondent": "ISNE",
+  "respondent-name": "ISO New England",
+  "type": "D",
+  "type-name": "Demand",
+  "timezone": "Eastern",
+  "timezone-description": "Eastern",
+  "value": "307092",
+  "value-units": "megawatthours"
+ },
+ {
+  "period": "2026-12-03",
+  "respondent": "ISNE",
+  "respondent-name": "ISO New England",
+  "type": "D",
+  "type-name": "Demand",
+  "timezone": "Eastern",
+  "timezone-description": "Eastern",
+  "value": "317931",
+  "value-units": "megawatthours"
+ },
+ {
+  "period": "2026-12-02",
+  "respondent": "ISNE",
+  "respondent-name": "ISO New England",
+  "type": "D",
+  "type-name": "Demand",
+  "timezone": "Eastern",
+  "timezone-description": "Eastern",
+  "value": "324901",
+  "value-units": "megawatthours"
+ },
+ {
+  "period": "2026-12-01",
+  "respondent": "ISNE",
+  "respondent-name": "ISO New England",
+  "type": "D",
+  "type-name": "Demand",
+  "timezone": "Eastern",
+  "timezone-description": "Eastern",
+  "value": "315854",
+  "value-units": "megawatthours"
+ }
+]
