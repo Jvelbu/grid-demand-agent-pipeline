@@ -1,42 +1,38 @@
 ---
 name: demand-pipeline
-description: Validate hourly EIA electricity demand for ISO New England and reconcile it with EIA's daily totals. Use when asked to run the demand pipeline, check demand data quality, or summarize daily demand and peaks.
+description: Use when adding or changing any pipeline that loads EIA electricity demand data in this repo.
 ---
 
-# Demand pipeline
+# Building a demand pipeline
 
-Run from the repository root with the virtual environment active:
+## Before writing code
+- Confirm every route, region code and type code against EIA's own
+  metadata. Never rely on memory. Record where you checked it.
+- Write down the unit (MWh), the time zone of the raw stamps (UTC), the time
+  zone that defines a day (Eastern), and that each stamp marks the END of its
+  hour. The hour ending at local midnight belongs to the day before.
 
-```bash
-python src/demand_pipeline.py tests/fixtures/isne_hourly.json tests/fixtures/isne_daily.json
-```
+## While building
+- Missing hour: report it and mark the day incomplete. Never fill it in,
+  interpolate it or count it as zero, and never compare that day's total.
+- Hour that appears twice: always report it. If the values match, count it
+  once. If they differ, exclude the hour and mark the day incomplete. Never
+  pick one or average them.
+- Every output number names its source: the EIA route, region, type and period
+  it came from, and whether it is EIA's value or one we calculated.
 
-Pass other files in the same format to check other weeks. The bundled fixtures
-cover December 1 to 7, 2026 (Eastern).
+## Before calling it done
+- Tests must compare our hourly sum for each local day with EIA's own daily
+  total, using saved real data. Tests must also break that data on purpose
+  (missing hour, matching and conflicting duplicates, wrong value) and cover
+  the midnight boundary and the 23 and 25 hour days. They run without a key.
+- Tolerance is 1 MWh per day. EIA publishes whole MWh and our settled week
+  matched exactly, so a larger gap is a real difference, not rounding. Never
+  raise the tolerance to make a test pass.
 
-Only run `python scripts/fetch_fixtures.py` if the user asks to refresh the
-fixtures. It needs `EIA_API_KEY` in the environment and overwrites them. Never
-print the key or write it to a file.
-
-## Read the result
-
-Exit code 0 means every check passed, 1 means issues were found (the report is
-still valid), and 2 means the input could not be used.
-
-| Check | Meaning |
-|---|---|
-| `duplicate_hour` | An hour appears twice. If the values differ, the hour is excluded. |
-| `missing_value` | An hour has no numeric value. It is excluded, not filled in. |
-| `implausible_value` | Zero, negative, or far from the median. Still counted. |
-| `incomplete_day` | The day lacks usable hours, so its total cannot be compared. |
-| `no_daily_total` | EIA's daily total is absent. |
-| `total_mismatch` | The hourly sum differs from EIA's total by more than 1 MWh. |
-
-## Report back
-
-1. Say first whether the data reconciles, and for how many days.
-2. List each issue with its day or hour.
-3. Give daily totals and the highest peak, with units (MWh) and Eastern time.
-
-Take every number from the report. Never estimate or fill in missing hours, and
-do not state a cause for a mismatch unless you have checked it.
+## Stop and ask me when
+- Hourly and daily totals disagree and the cause is not proven.
+- A change would alter the tolerance, the plausible range, the time zone, or
+  how missing or duplicate hours are handled.
+- A change would add a region or data source, or replace saved fixtures.
+- A step would delete data, or put the API key anywhere but the environment.
