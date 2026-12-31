@@ -1,111 +1,81 @@
 # Notes
 
-How the daily demand table works, how it was checked, and what the AI agent
-(Claude Code) got wrong along the way. Drafted by the agent.
+I built this with an AI agent (Claude Code), which also drafted these notes.
 
-## What it does
+## What the code does
 
-`daily_demand(path)` in `src/demand.py` reads hourly ISO New England demand and
-returns one row per Eastern calendar day:
+It takes hourly electricity demand for New England and adds it up into one total
+per day, in Eastern time.
 
-| Column | Meaning |
-|---|---|
-| `date` | Eastern calendar day |
-| `total_mwh` | Sum of that day's hours, or blank if any hour is missing |
-| `hours_counted` | How many usable hours the day had |
-| `source` | Which EIA data the total was calculated from |
+Each row has the date, the total in MWh, how many hours were counted, and where
+the data came from. If any hour is missing, the total is left blank.
 
-## The code, step by step
+## How it works
 
-`demand.py` reuses four functions from `src/demand_pipeline.py`, so the rules
-live in one place.
+`daily_demand` in `src/demand.py` does the job in five steps:
 
-| Function | In one sentence |
-|---|---|
-| `load_rows` | Reads the file, refuses anything that is not demand (type `D`) in megawatthours for one region, and turns the text values into numbers. |
-| `prepare_hourly` | Works out which Eastern day each hour belongs to. |
-| `check_hourly` | Finds repeated, missing and implausible hours, and drops the ones that cannot be used. |
-| `hours_in_day` | Says how many hours a day should have: 24, or 23 or 25 when the clocks change. |
+1. **Read the file.** Stop if it is not demand data in megawatthours.
+2. **Put each hour in the right Eastern day.**
+3. **Look for problems.** Warn about repeated or missing hours.
+4. **Count the hours in each day.** A normal day has 24. Clock-change days have
+   23 or 25.
+5. **Add up the complete days.** An incomplete day gets a blank total. A day
+   with no usable hours gets a warning and no row.
 
-`daily_demand` then does this:
+It uses four helpers from `src/demand_pipeline.py`:
 
-1. **Load the file.** `load_rows` stops with an error if the data is the wrong
-   type or unit. A row with no `period` is also an error, because an hour with
-   no time cannot be put in a day.
-2. **Assign days and check hours.** Every problem hour is logged as a warning.
-3. **Walk through every day from first to last.** Going by the calendar, not
-   just the days that have data, means a day that is missing completely is
-   still reported.
-4. **Compare the hours found with the hours expected.** If they differ, log
-   `incomplete_day`.
-5. **Skip a day with no usable hours.** There is nothing to add up, so it gets
-   a warning and no row.
-6. **Build the row.** The total is the sum only if the day is complete.
-   Otherwise it is blank (`NaN`).
-7. **Name the source.** The text gives the EIA route, region, type and the
-   first and last hour used, and says the total was calculated.
+- `load_rows` reads the file and refuses the wrong kind of data.
+- `prepare_hourly` works out which day each hour belongs to.
+- `check_hourly` finds bad hours and removes the ones that can't be used.
+- `hours_in_day` says how many hours a day should have.
 
-## Why one hour is subtracted
+## The tricky part: midnight
 
-`period` is in UTC and marks the **end** of the hour. The hour stamped
-`2026-12-02T05` ends at midnight Eastern, so it belongs to December 1:
+Each time stamp is in UTC and marks the **end** of its hour.
 
-| | Eastern time | Day |
+So the hour stamped `2026-12-02T05` ends at midnight Eastern. It covers 11 pm to
+midnight on **December 1**, but reading the stamp directly would put it on
+December 2.
+
+The fix is to subtract one hour before reading the date.
+
+## How I know the numbers are right
+
+The totals match the ones EIA publishes for all seven saved days, December 1 to
+7, 2026. A gap of more than 1 MWh counts as a mismatch.
+
+There are five main tests. Each one was run against code broken on purpose, to
+prove that it can fail:
+
+| Test | What was broken | Result |
 |---|---|---|
-| As stamped (hour end) | 2026-12-02 00:00 | December 2, wrong |
-| Minus one hour (hour start) | 2026-12-01 23:00 | December 1, right |
+| 1. Totals match EIA | Added 2 MWh to every total | Failed, as it should |
+| 2. Every day has 24 hours | Skipped the one-hour shift | Failed, as it should |
+| 3. A missing hour is reported | Returned a partial total | Failed, as it should |
+| 4. A repeated hour is reported | Turned off the warning | Failed, as it should |
+| 5. Forecast data is refused | Skipped the type check | Failed, as it should |
 
-The code subtracts the hour in UTC and then converts to Eastern. What matters
-is that the hour is subtracted before the date is read. The conversion uses
-`America/New_York`, not a fixed offset, so clock changes are handled.
+Test 5 matters most. Forecast numbers look just like demand numbers, so using
+the wrong code (`DF` instead of `D`) would give wrong answers with no error.
 
-EIA's metadata does not say the stamps mark the end of the hour. The evidence is
-that the totals match EIA's only when they are read that way. See
-`docs/eia-metadata.md`.
-
-## How the numbers were checked
-
-All seven saved days (December 1 to 7, 2026) match EIA's own daily totals. The
-allowed gap is 1 MWh.
-
-Each core test was also run against code broken on purpose, to prove that it
-can fail. The code was restored after each one.
-
-| Test | How the code was broken | What the test caught |
-|---|---|---|
-| 1. Totals match EIA | Added 2 MWh to each total | Every day was off by 2 |
-| 2. 24 hours in every day | Did not subtract the hour | The first day had 23 hours, and there was an extra day |
-| 3. Missing hour | Returned the partial sum | 303,636 MWh instead of a blank |
-| 4. Repeated hour | Stopped logging problem hours | The warning was missing |
-| 5. Forecast data (`DF`) | Skipped the type check | The code ran instead of refusing |
-
-Test 5 matters because forecast values look just like demand values. Without
-the check, the wrong type code gives believable numbers and no error.
+GitHub runs all the tests on every pull request, using the package versions in
+`requirements.txt`.
 
 ## What the agent got wrong
 
-**It returned a believable total for an incomplete day.**
-With one hour missing, December 3 showed 303,636 MWh. The real total is 317,931.
-There was a warning in the log, but the number itself looked normal.
-*Noticed by:* test 3, which failed on the first version, after it was merged.
-*Fixed by:* leaving the total blank, and adding the missing rule to `SKILL.md`.
+**It gave a normal-looking total for a day with a missing hour.**
+December 3 showed 303,636 MWh instead of 317,931. There was a warning, but the
+number looked fine. Test 3 caught it. The total is now blank, and the skill has
+a rule about it.
 
-**It drafted a skill that conflicted with the one already in this repo.**
-Working in a new, empty folder, it wrote its own rules: stop with an error on
-conflicting repeated hours, and use the file name as the source. This repo's
-skill says to report the hour and leave it out, and to name the EIA route,
-region, type and period.
-*Noticed by:* comparing the two once the agent looked at GitHub.
-*Fixed by:* dropping the draft and following this repo's skill.
+**It wrote its own rules when this repo already had some.**
+The two sets disagreed about repeated hours and how to name the source.
+Comparing them showed the conflict, and the agent's version was dropped.
 
-**It said the fixture was missing when it was in this repo.**
-It searched the computer several times before checking GitHub.
-*Noticed by:* looking at the repo when asked to do the work on GitHub.
-*Fixed by:* working from a clone of this repo.
+**It said the data file was missing.**
+The file was in this repo the whole time. The agent had searched the computer
+before checking GitHub.
 
-## Versions tested
+## What I'd remember
 
-GitHub runs all the tests on every pull request, on Python 3.13 with the
-versions pinned in `requirements.txt` (pandas 3.1.2, numpy 2.6.0). They pass.
-They also pass on Python 3.9 with pandas 2.3.3, which is what the code was first
-tested on.
+A warning is not enough if the number next to it still looks right.
