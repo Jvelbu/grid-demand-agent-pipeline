@@ -103,7 +103,9 @@ It searched the computer several times before checking GitHub.
 *Noticed by:* looking at the repo when asked to do the work on GitHub.
 *Fixed by:* working from a clone of this repo.
 
-## Still open
+## Versions tested
 
-The code was tested on Python 3.9 with pandas 2.3.3. It has not yet been tested
-with the versions pinned in `requirements.txt`, which need Python 3.12 or later.
+GitHub runs all the tests on every pull request, on Python 3.13 with the
+versions pinned in `requirements.txt` (pandas 3.1.2, numpy 2.6.0). They pass.
+They also pass on Python 3.9 with pandas 2.3.3, which is what the code was first
+tested on.
