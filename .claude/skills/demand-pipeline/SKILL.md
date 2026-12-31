@@ -15,6 +15,8 @@ description: Use when adding or changing any pipeline that loads EIA electricity
 ## While building
 - Missing hour: report it and mark the day incomplete. Never fill it in,
   interpolate it or count it as zero, and never compare that day's total.
+  In a table of daily totals, leave that day's total blank: a partial sum
+  looks like a real one.
 - Hour that appears twice: always report it. If the values match, count it
   once. If they differ, exclude the hour and mark the day incomplete. Never
   pick one or average them.
