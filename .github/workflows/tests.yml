@@ -1,0 +1,23 @@
+name: Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"  # the pinned numpy needs 3.12 or later
+          cache: pip
+      - run: pip install -r requirements.txt
+      # The tests use saved data, so no EIA key is needed here.
+      - run: pytest
