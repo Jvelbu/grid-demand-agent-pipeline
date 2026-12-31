@@ -13,8 +13,9 @@ def daily_demand(path):
     """Return a DataFrame with date, total_mwh, hours_counted and source.
 
     Missing hours are never filled in. Problem hours and incomplete days are
-    logged as warnings. An incomplete day keeps its row, but its total is not
-    comparable with other days. A day with no usable hours has no row.
+    logged as warnings. An incomplete day keeps its row and hours_counted, but
+    total_mwh is blank (NaN) because a partial sum looks like a real total.
+    A day with no usable hours has no row.
     """
     raw = dp.load_rows(path)
     if raw["period"].isna().any():
@@ -41,7 +42,7 @@ def daily_demand(path):
                        (hours["hour_end"].min(), hours["hour_end"].max()))
         rows.append({
             "date": stamp.date(),
-            "total_mwh": float(hours["value"].sum()),
+            "total_mwh": float(hours["value"].sum()) if count == expected else float("nan"),
             "hours_counted": count,
             "source": f"calculated from EIA {dp.HOURLY_ROUTE}, {respondent}, type D, "
                       f"hours ending {first} to {last} UTC",
