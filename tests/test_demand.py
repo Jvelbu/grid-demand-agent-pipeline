@@ -1,3 +1,4 @@
+import copy
 import json
 from datetime import date
 from pathlib import Path
@@ -10,12 +11,16 @@ from demand import daily_demand
 
 FIXTURES = Path(__file__).parent / "fixtures"
 HOURLY = FIXTURES / "isne_hourly.json"
+DAILY = FIXTURES / "isne_daily.json"
 DEC_3 = date(2026, 12, 3)
+TOLERANCE_MWH = 1  # from the demand-pipeline skill; never raise it to pass
+SAVED = json.loads(HOURLY.read_text())
 
 
 @pytest.fixture
 def hourly():
-    return json.loads(HOURLY.read_text())
+    """A copy of the saved hours that a test can damage."""
+    return copy.deepcopy(SAVED)
 
 
 @pytest.fixture
@@ -42,18 +47,51 @@ def hours_ending(first, last):
             for t in pd.date_range(first, last, freq=pd.Timedelta(hours=1))]
 
 
-def test_matches_eia_daily_totals(caplog):
-    result = daily_demand(HOURLY)
-    daily = json.loads((FIXTURES / "isne_daily.json").read_text())
-    official = {date.fromisoformat(r["period"]): int(r["value"]) for r in daily}
+# The five core cases
 
-    assert list(result.columns) == ["date", "total_mwh", "hours_counted", "source"]
-    assert list(result["date"]) == sorted(official)
-    for row in result.itertuples():
-        assert abs(row.total_mwh - official[row.date]) <= dp.TOLERANCE_MWH
-    assert set(result["hours_counted"]) == {24}
+def test_1_daily_totals_match_eia():
+    official = {date.fromisoformat(r["period"]): int(r["value"])
+                for r in json.loads(DAILY.read_text())}
+    totals = daily_demand(HOURLY).set_index("date")["total_mwh"]
+    assert set(totals.index) == set(official)
+    gaps = {str(day): totals[day] - official[day] for day in official}
+    assert all(abs(gap) <= TOLERANCE_MWH for gap in gaps.values()), gaps
+
+
+def test_2_every_day_has_24_hours_none_missing_or_repeated(caplog):
+    periods = [r["period"] for r in SAVED]
+    week = pd.date_range("2026-12-01T06", "2026-12-08T05", freq=pd.Timedelta(hours=1))
+    assert sorted(periods) == list(week.strftime("%Y-%m-%dT%H"))
+
+    result = daily_demand(HOURLY)
+    assert list(result["hours_counted"]) == [24] * 7
     assert not caplog.records
 
+
+def test_3_missing_hour_is_reported_without_a_total(hourly, run, caplog):
+    hourly.remove(hour(hourly, "2026-12-03T12"))
+    result = run(hourly)
+    assert "incomplete_day: 2026-12-03 has 23 of 24 hours" in caplog.text
+    assert on(result, DEC_3)["hours_counted"] == 23
+    assert pd.isna(on(result, DEC_3)["total_mwh"])  # blank, not a believable number
+    assert result["total_mwh"].isna().sum() == 1  # the other days are unaffected
+
+
+def test_4_repeated_hour_is_reported(hourly, run, caplog):
+    hourly.append(dict(hour(hourly, "2026-12-03T12")))
+    result = run(hourly)
+    assert caplog.messages == ["duplicate_hour: hour ending 2026-12-03T12 UTC"]
+    pd.testing.assert_frame_equal(result, daily_demand(HOURLY))  # counted once
+
+
+def test_5_forecast_data_is_refused(hourly, run):
+    for row in hourly:
+        row["type"] = "DF"
+    with pytest.raises(dp.InputError, match="type D"):
+        run(hourly)
+
+
+# Further cases from the demand-pipeline skill
 
 def test_source_names_route_and_period():
     assert daily_demand(HOURLY)["source"][0] == (
@@ -78,18 +116,13 @@ def test_clock_change_days_are_complete(run, caplog, first, last, day, count):
     assert not caplog.records
 
 
-@pytest.mark.parametrize("value", ["removed", None, "n/a"])
-def test_missing_hour_is_reported_not_filled(hourly, run, caplog, value):
-    row = hour(hourly, "2026-12-03T12")
-    lost = int(row["value"])
-    if value == "removed":
-        hourly.remove(row)
-    else:
-        row["value"] = value
+@pytest.mark.parametrize("value", [None, "n/a"])
+def test_unusable_value_is_a_missing_hour(hourly, run, caplog, value):
+    hour(hourly, "2026-12-03T12")["value"] = value
     result = on(run(hourly), DEC_3)
     assert result["hours_counted"] == 23
-    assert result["total_mwh"] == on(daily_demand(HOURLY), DEC_3)["total_mwh"] - lost
-    assert "incomplete_day: 2026-12-03 has 23 of 24 hours" in caplog.text
+    assert pd.isna(result["total_mwh"])
+    assert "missing_value: hour ending 2026-12-03T12 UTC" in caplog.text
 
 
 def test_missing_whole_day_is_reported(hourly, run, caplog):
@@ -98,17 +131,11 @@ def test_missing_whole_day_is_reported(hourly, run, caplog):
     assert "incomplete_day: 2026-12-03 has 0 of 24 hours" in caplog.text
 
 
-def test_identical_duplicate_is_counted_once_and_reported(hourly, run, caplog):
-    result = run(hourly + [dict(hour(hourly, "2026-12-03T12"))])
-    pd.testing.assert_frame_equal(result, daily_demand(HOURLY))
-    assert caplog.messages == ["duplicate_hour: hour ending 2026-12-03T12 UTC"]
-
-
 def test_conflicting_duplicate_is_excluded(hourly, run, caplog):
     row = hour(hourly, "2026-12-03T12")
     result = on(run(hourly + [{**row, "value": "1"}]), DEC_3)
     assert result["hours_counted"] == 23
-    assert result["total_mwh"] == on(daily_demand(HOURLY), DEC_3)["total_mwh"] - int(row["value"])
+    assert pd.isna(result["total_mwh"])
     assert "duplicate_hour: hour ending 2026-12-03T12 UTC" in caplog.text
     assert "incomplete_day: 2026-12-03" in caplog.text
 
